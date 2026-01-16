@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset='utf-8'>
+    <meta http-equiv='X-UA-Compatible' content='IE=edge'>
+    <title>Perfumes lover</title>
+    <meta name='viewport' content='width=device-width, initial-scale=1'>
+
+    <style>
+ @import url('https://fonts.googleapis.com/css2?family=Quicksand:wght@300;400;500;600;700&display=swap');
+
+*{
+    margin: 0; padding: 0;
+    box-sizing: border-box;
+    outline: none; border: none;
+    text-decoration: none;
+}
+body {
+     font-family: 'Quicksand', sans-serif;
+     background-color:  #000000;
+     
+ }
+
+
+
+header{
+    min-height: 100vh;
+    font-size: 1.2rem;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.container{
+    background: transparent;
+    border: 2px solid  #fbf7eb;
+    box-shadow: 0 0 10px rgba(0, 0, 0, .2);
+    color:  #fbf7eb;
+    max-width: 800px;
+    min-height: 300px;
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    padding-top: .5rem;
+    padding-bottom: .2rem;
+    padding-left: 3rem;
+    padding-right: 3rem;
+}
+.container form h3{
+    text-transform: uppercase;
+    font-size: 3.5rem;
+    color: whitesmoke;
+}
+.container form .box{
+    display: flex;
+    align-items: center;
+    margin-top: 1rem;
+    margin-bottom: 1rem;
+    background: transparent;
+    border: 2px solid  #fbf7eb;
+}
+.container .box span{
+    color: whitesmoke;
+    font-size: 1rem;
+    padding-left: 2rem;
+}
+.container form .box input{
+    width: 80%;
+    padding: 1rem;
+    font-size: 1rem;
+    color: rgb(255, 255, 255);
+    text-transform: none;
+    background: none;
+}
+.btn {
+    display: inline-block;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 15px;
+}
+
+.btn-primary {
+    color: #fbf7eb;
+    background: #000000;
+    border: 2px solid  #fbf7eb;
+    width: 5rem;
+    margin: 1rem 0 1rem 8rem;
+}
+
+.btn-primary:hover {
+    background:  #fbf7eb ;
+    color: #000000;
+    cursor: pointer;
+}
+    </style>
+</head>
+<body>
+    <header>
+        <div class="container">
+            <form>
+                <h3 class="title">Contact Us</h3>
+                <div class="box">
+                    <input type="text" placeholder="name">
+                </div>
+                <div class="box">
+                    <input type="email" placeholder="email">
+                </div>
+                <div class="box">
+                    <input type="number" placeholder="your number">
+                </div>
+                <input class="btn btn-primary" value="Send">
+            </form>
+        </div>
+    </header> 
+</body>
+</html>
